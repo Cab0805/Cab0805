@@ -2,9 +2,9 @@
 
 **`Estudante de CC`**
 
-Sou estudante de Ciência da Computação na **UNIFACS**, com interesse em programação, tecnologia e inovação. Atualmente estou aprofundando meus conhecimentos em **Python** e fundamentos de **programação orientada a objetos**, sempre buscando aplicar a teoria em projetos práticos.
+Sou estudante de Ciência da Computação na **UNIFACS**, com interesse em programação, tecnologia e inovação. Atualmente estou aprofundando meus conhecimentos em **Python**, **SQL** e fundamentos de **programação orientada a objetos**, sempre buscando aplicar a teoria em projetos práticos.
 
-Tenho perfil proativo, gosto de aprender de forma autônoma e estou em constante desenvolvimento para conquistar experiência profissional na área de tecnologia. Meu objetivo é iniciar a carreira em **desenvolvimento de software**, contribuindo em projetos que envolvam **resolução de problemas, automação e impacto positivo por meio da tecnologia**.
+Tenho perfil proativo, gosto de aprender de forma autônoma e estou em constante desenvolvimento para conquistar experiência profissional na área de tecnologia. Meu objetivo é iniciar a carreira em **desenvolvimento de software**, **analise de dados** e **engenharia de IA** contribuindo em projetos que envolvam **resolução de problemas, automação e impacto positivo por meio da tecnologia**.
 
 ---
 
