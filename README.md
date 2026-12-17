@@ -23,15 +23,7 @@ Tenho perfil proativo, gosto de aprender de forma autônoma e estou em constante
 
 ---
 
-### 📊 Estatísticas GitHub
 
-<p align="center">
-  <img 
-    alt="GitHub Stats" 
-    height="180" 
-    src="https://github-readme-stats.vercel.app/api?username=Cab0805&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-</p>
 
 ---
 
